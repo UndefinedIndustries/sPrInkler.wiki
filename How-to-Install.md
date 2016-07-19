@@ -2,7 +2,7 @@
 
 2) Install PHP5 for your websever.
 
-3) 'git pull https://github.com/UndefinedIndustries/sPrInkler'
+3) run 'git pull https://github.com/UndefinedIndustries/sPrInkler'
 
 4) In the directory of isntallation, edit line 5 on lib/runsys.sh, change the location of the directory to where it is installed.
 
