@@ -16,4 +16,4 @@
 6) Log into the page!
 
 =====================================
-THE GPIO PINS ARE USINB BCM NUMBERS 13,18,23,17,27,22,10,9,11,19. 
+THE GPIO PINS ARE USING BCM NUMBERS 13,18,23,17,27,22,10,9,11,19. 
