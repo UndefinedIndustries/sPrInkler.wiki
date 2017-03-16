@@ -8,4 +8,6 @@ PHP5 for your web server
 
 git
 
+Python 2 or greater
+
 [WiringPi](http://wiringpi.com/download-and-install/)
