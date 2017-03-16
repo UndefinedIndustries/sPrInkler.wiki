@@ -1,1 +1,1 @@
-test
+This page will be dedicated to documentation
