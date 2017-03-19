@@ -9,5 +9,5 @@ Wont run python scripts?
 
 On/Off status or System schedule not working/updating?
 
-   Make sure that you have the permissions sat up so that the group and user www-data can read and write to the file. If all else fails, run '# chmod 777 -R location/of/install/
+   Make sure that you have the permissions sat up so that the group and user www-data can read and write to the file. If all else fails, run '# chmod 777 -R location/of/install/'
 
